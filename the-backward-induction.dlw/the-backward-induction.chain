@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1807
+slug  : the-backward-induction
+seal  : 0190ccaa0b78e124598b583d3f52c4e3079bf71be8f0c5227326aa9129a17a1b
+prev  : dca797cc2f75d4620ca5f0be5216605c4d4380b140aad4adf6385209aeb01970
+link  : 025acddbf873e8d3878dd4a41cb751c8571c0a0e14f1a927ad1f78162cf869b2
+head  : d72ffc4bb116d9db1efa88b0890194671e008435ea81d838eca5238aed8bdd30
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
